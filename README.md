@@ -1,17 +1,17 @@
 # 国科大讲座自动预约
 
-提前选好科学前沿讲座或人文讲座，助手会在学校开放报名时自动尝试预约。支持安卓手机和 Windows 电脑，任选一台设备运行即可。
+提前选好科学前沿讲座或人文讲座，助手会在学校开放报名时自动尝试预约。
 
 ## 下载 v2.4.0
 
-| 设备 | 安装包 | 如何安装 |
-| --- | --- | --- |
-| Android 8.0 及以上 | [下载安卓 APK](https://github.com/xrzm57422/ucas-lecture-assistant/releases/download/v2.4.0/UCAS-Lecture-Android-2.4.0.apk) | 可直接覆盖安装 v2.3.5，也可拖入 MuMu 模拟器 |
-| Windows 10 / 11 x64 | [下载 Windows ZIP](https://github.com/xrzm57422/ucas-lecture-assistant/releases/download/v2.4.0/UCAS-Lecture-Windows-2.4.0.zip) | 退出旧版，完整解压到固定目录，双击 `UCAS-Lecture.exe` |
+| 支持平台 | 下载 |
+| --- | --- |
+| Android 8.0 及以上 | [安卓 APK](https://github.com/xrzm57422/ucas-lecture-assistant/releases/download/v2.4.0/UCAS-Lecture-Android-2.4.0.apk) |
+| Windows 10 / 11 x64 | [Windows ZIP](https://github.com/xrzm57422/ucas-lecture-assistant/releases/download/v2.4.0/UCAS-Lecture-Windows-2.4.0.zip) |
 
 [更新说明和文件校验值](https://github.com/xrzm57422/ucas-lecture-assistant/releases/tag/v2.4.0) · [全部版本](https://github.com/xrzm57422/ucas-lecture-assistant/releases)
 
-升级后请先在「我的任务」核对旧任务，确认仍需预约后再恢复。Windows 版可独立运行，无需安装模拟器或 Chrome 扩展。
+升级后请先在「我的任务」核对旧任务，确认仍需预约后再恢复。
 
 ## 使用方法
 
@@ -22,9 +22,8 @@
 
 ## 锁屏和睡眠
 
-- **安卓手机**　在「预约设置」检查闹钟和提醒、电池优化、预约通知。部分手机还需要允许自启动和后台联网。可先运行「开始 45 秒息屏测试」，锁屏约一分钟后查看通知或运行记录。测试使用模拟数据，不会向学校报名。
+- **Android**　在「预约设置」中检查闹钟和提醒、电池优化及预约通知。可用「开始 45 秒息屏测试」检查后台运行情况。测试不会向学校报名。
 - **Windows**　有任务运行时，关闭窗口会收至系统托盘。可以关屏或锁屏。若要让电脑睡眠，请插电并检查助手显示的唤醒时间。系统允许时，助手会尝试提前 90 秒唤醒电脑。若提示无法唤醒，请让系统保持运行。
-- **MuMu 模拟器**　使用安卓包时，电脑和模拟器都要保持运行。希望电脑从睡眠中唤醒时，请使用 Windows 版。
 
 ## 在 Chrome 讲座页勾选（可选）
 
